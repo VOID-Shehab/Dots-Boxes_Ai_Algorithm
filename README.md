@@ -44,7 +44,7 @@
 <table>
   <tr>
     <td align="center"><img src="docs/gui.png" alt="Start of a game" width="300"><br><sub>Start of a game (Human vs AI)</sub></td>
-    <td align="center"><img src="docs/gui-midgame.png" alt="Game in progress" width="300"><br><sub>AI vs AI in progress</sub></td>
+    <td align="center"><img src="docs/gui-midgame.png" alt="Game in progress" width="300"><br><sub>Human vs AI in progress</sub></td>
     <td align="center"><img src="docs/gui-final.png" alt="Final result" width="300"><br><sub>Final result</sub></td>
   </tr>
 </table>
